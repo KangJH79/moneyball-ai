@@ -5807,5 +5807,39 @@
     "time": "2026-11-28 12:02:09"
    }
   ]
+ },
+ {
+  "id": "20261129-05",
+  "title": "최민희 중징계, 김민석 대표는?",
+  "caption": "<최민희 중징계, 김민석 대표는?>\n\n최민희 중징계 의결…\n김민석 대표는 말을 아꼈습니다\n\n친청계는 되묻습니다\n그럼 김 대표는 어떻게?\n\n같은 잣대가 적용될까요…\n\n여러분 생각은? 댓글로 1 또는 2\n1 대표도 같은 잣대\n2 별개의 사안\n\n📌 출처: 중앙일보 11.28 · 오마이뉴스 11.27 · 중앙SUNDAY 11.28 · 조선일보 11.28\n📷 사진: 델리민주 [더불어민주당], CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-29T04:41:09",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003568596",
+    "time": "2026-11-28 18:48:09"
+   },
+   {
+    "press": "오마이뉴스",
+    "url": "https://n.news.naver.com/mnews/article/047/0002537524",
+    "time": "2026-11-27 17:41:09"
+   },
+   {
+    "press": "중앙SUNDAY",
+    "url": "https://n.news.naver.com/mnews/article/353/0000057440",
+    "time": "2026-11-28 01:39:11"
+   },
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004012240",
+    "time": "2026-11-28 00:40:26"
+   }
+  ]
  }
 ]
