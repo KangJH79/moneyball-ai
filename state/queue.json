@@ -5705,5 +5705,107 @@
     "time": "2026-11-27 16:55:39"
    }
   ]
+ },
+ {
+  "id": "20261129-02",
+  "title": "또 '내란 종식', 민생은?",
+  "caption": "<또 '내란 종식', 민생은?>\n\n이 대통령이 다시\n'내란 종식'을 말했습니다\n\n개혁위원장은 국민 삶이\n여전히 팍팍하다는데…\n\n위원회 격상보다\n체감할 변화가 먼저 아닐까요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 내란 책임 추궁\n2 팍팍한 민생 해결\n\n📌 출처: 뉴스1 11.27 · 뉴시스 11.27 · 노컷뉴스 11.27 · 조세일보 11.27\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-29T03:24:37",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009314916",
+    "time": "2026-11-27 19:12:19"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014350238",
+    "time": "2026-11-27 19:15:14"
+   },
+   {
+    "press": "노컷뉴스",
+    "url": "https://n.news.naver.com/mnews/article/079/0004214721",
+    "time": "2026-11-27 16:25:11"
+   },
+   {
+    "press": "조세일보",
+    "url": "https://n.news.naver.com/mnews/article/123/0002395009",
+    "time": "2026-11-27 17:12:13"
+   }
+  ]
+ },
+ {
+  "id": "20261129-03",
+  "title": "중국 고문 이력, 해명이면 끝?",
+  "caption": "<중국 고문 이력, 해명이면 끝?>\n\n국정원장 후보자의\n중국 지방정부 고문 이력…\n\n본인은 \"무보수 명예직\"\n'공산당 옹호' 규정은 \"금시초문\"\n\n그런데 경력 증빙은 못 했다\n청문회, 똑똑히 지켜봅시다\n\n여러분 생각은? 댓글로 1 또는 2\n1 충분히 납득된다\n2 더 따져봐야 한다\n\n📌 출처: 연합뉴스TV 11.28 · 경기일보 11.28 · 연합뉴스 11.28 · 서울신문 11.28\n📷 사진: Simon Villeneuve, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-29T03:28:04",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "연합뉴스TV",
+    "url": "https://n.news.naver.com/mnews/article/422/0000930862",
+    "time": "2026-11-28 18:20:17"
+   },
+   {
+    "press": "경기일보",
+    "url": "https://n.news.naver.com/mnews/article/666/0000134175",
+    "time": "2026-11-28 19:13:11"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016468963",
+    "time": "2026-11-28 17:50:24"
+   },
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003704104",
+    "time": "2026-11-28 20:14:16"
+   }
+  ]
+ },
+ {
+  "id": "20261129-04",
+  "title": "판다 요청에 돌아온 중국 난색",
+  "caption": "<판다 요청에 돌아온 중국 난색>\n\n1월엔 긍정 답변이었는데…\n이제는 \"어렵다\"랍니다\n\n이유는 '대만관' 논란\n하나의 중국까지 강조\n\n국민의힘은 \"민망함은 국민 몫\"\n이게 실리외교입니까?\n\n여러분 생각은? 댓글로 1 또는 2\n1 정부 외교 돌아봐야\n2 중국 태도가 문제\n\n📌 출처: 연합뉴스TV 11.27 · 연합뉴스 11.27 · 조선일보 11.28 · 매일신문 11.28\n📷 사진: Northmetpit, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-29T03:29:07",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "연합뉴스TV",
+    "url": "https://n.news.naver.com/mnews/article/422/0000930689",
+    "time": "2026-11-27 21:04:14"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016467951",
+    "time": "2026-11-27 15:09:33"
+   },
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004012235",
+    "time": "2026-11-28 00:38:31"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001042828",
+    "time": "2026-11-28 12:02:09"
+   }
+  ]
  }
 ]
