@@ -5841,5 +5841,141 @@
     "time": "2026-11-28 00:40:26"
    }
   ]
+ },
+ {
+  "id": "20261130-01",
+  "title": "한동훈, 결국 국민의힘과 법정으로",
+  "caption": "<한동훈, 결국 국민의힘과 법정으로>\n\n제명 열 달 만에 소송 예고.\n\"조작 제명\"이라는 한동훈 의원,\n\"법적으로 해결하라\"는 장 대표.\n\n보수 재건 외치며 집안싸움…\n출처: 세계일보·중앙일보\n\n여러분 생각은? 댓글로 1 또는 2\n1 법으로 바로잡아야\n2 당 안에서 풀어야\n\n📌 출처: 세계일보 11.29 · 강원일보 11.29 · 디지털타임스 11.29 · 중앙일보 11.29\n📷 사진: 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음 / 국민의힘TV, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-30T03:15:12",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "세계일보",
+    "url": "https://n.news.naver.com/mnews/article/022/0004178978",
+    "time": "2026-11-29 14:27:10"
+   },
+   {
+    "press": "강원일보",
+    "url": "https://n.news.naver.com/mnews/article/087/0001234170",
+    "time": "2026-11-29 15:49:10"
+   },
+   {
+    "press": "디지털타임스",
+    "url": "https://n.news.naver.com/mnews/article/029/0003061708",
+    "time": "2026-11-29 14:23:11"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003568675",
+    "time": "2026-11-29 14:32:55"
+   }
+  ]
+ },
+ {
+  "id": "20261130-02",
+  "title": "법관 대표들, 오늘 한자리에",
+  "caption": "<법관 대표들, 오늘 한자리에>\n\n사법부가 목소리를 낼까…\n\n창원지법에 이어\n이제 전국 법관 대표들\n\n재판 독립은\n국민 모두의 권리다\n여러분 생각은?\n\n여러분 생각은? 댓글로 1 또는 2\n1 공식 입장 내야\n2 신중해야 한다\n\n📌 출처: 머니투데이 11.29 · 서울경제 11.28 · 연합뉴스 11.29 · 국민일보 11.30\n📷 사진: Seoul Institute, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-30T03:17:14",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "머니투데이",
+    "url": "https://n.news.naver.com/mnews/article/008/0005447832",
+    "time": "2026-11-29 10:34:57"
+   },
+   {
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004687177",
+    "time": "2026-11-28 19:31:10"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016469147",
+    "time": "2026-11-29 07:05:01"
+   },
+   {
+    "press": "국민일보",
+    "url": "https://n.news.naver.com/mnews/article/005/0001888158",
+    "time": "2026-11-30 02:07:06"
+   }
+  ]
+ },
+ {
+  "id": "20261130-03",
+  "title": "강금실 '무보수 명예직' 해명",
+  "caption": "<강금실 '무보수 명예직' 해명>\n\n중국 지방정부 특별고문 이력.\n본인 해명은 '무보수 명예직'.\n\n그런데 증빙 서류는 없다.\n여당 의원은 재산 액수로 엄호…\n\n국정원장 자리, 이걸로 충분한가?\n\n여러분 생각은? 댓글로 1 또는 2\n1 청문회서 따져야\n2 문제없다\n\n📌 출처: TV조선 11.29 · 경기일보 11.28 · 한겨레 11.29 · 더팩트 11.28\n📷 사진: koreanet ; cropped by 밥풀떼기, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음 / Vadelmavene, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-30T03:18:41",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "TV조선",
+    "url": "https://n.news.naver.com/mnews/article/448/0000654111",
+    "time": "2026-11-29 18:33:26"
+   },
+   {
+    "press": "경기일보",
+    "url": "https://n.news.naver.com/mnews/article/666/0000134175",
+    "time": "2026-11-28 19:13:11"
+   },
+   {
+    "press": "한겨레",
+    "url": "https://n.news.naver.com/mnews/article/028/0002834502",
+    "time": "2026-11-29 19:48:10"
+   },
+   {
+    "press": "더팩트",
+    "url": "https://n.news.naver.com/mnews/article/629/0000556456",
+    "time": "2026-11-28 15:11:08"
+   }
+  ]
+ },
+ {
+  "id": "20261130-04",
+  "title": "집값 폭락 걱정하는 대통령",
+  "caption": "<집값 폭락 걱정하는 대통령>\n\n\"수십억씩 떨어진다\"…\n대통령의 진단입니다\n\n떨어지면 공공이 사서 받친다?\n그 돈은 어디서 나올까요\n\n출처: 연합뉴스·뉴시스 29일\n\n여러분 생각은? 댓글로 1 또는 2\n1 세금 낭비다\n2 필요한 완충장치다\n\n📌 출처: 뉴시스 11.29 · 연합뉴스 11.29 · 동아일보 11.29 · 프레시안 11.29\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-11-30T03:28:58",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014351928",
+    "time": "2026-11-29 18:45:02"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016469922",
+    "time": "2026-11-29 17:53:16"
+   },
+   {
+    "press": "동아일보",
+    "url": "https://n.news.naver.com/mnews/article/020/0003765979",
+    "time": "2026-11-29 17:01:08"
+   },
+   {
+    "press": "프레시안",
+    "url": "https://n.news.naver.com/mnews/article/002/0002468085",
+    "time": "2026-11-29 18:06:13"
+   }
+  ]
  }
 ]
