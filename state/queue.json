@@ -5977,5 +5977,141 @@
     "time": "2026-11-29 18:06:13"
    }
   ]
+ },
+ {
+  "id": "20261201-01",
+  "title": "밥 대신 법치를 택한 이기인",
+  "caption": "<밥 대신 법치를 택한 이기인>\n\n대법원장 탄핵을 막겠다며\n이기인 비대위원장이 굶기로 했다.\n\n쓰러지든, 철회하든\n결론 날 때까지 싸우겠다고…\n\n상식을 위한 단식, 응원합니다.\n\n여러분 생각은? 댓글로 1 또는 2\n1 법치 지킨 용기\n2 다른 방법 있다\n\n📌 출처: 헤럴드경제 11.30 · 더팩트 11.30 · 이데일리 11.30 · 조세일보 11.30\n📷 사진: 가물치스튜디오, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-01T03:41:56",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "헤럴드경제",
+    "url": "https://n.news.naver.com/mnews/article/016/0002730534",
+    "time": "2026-11-30 16:45:13"
+   },
+   {
+    "press": "더팩트",
+    "url": "https://n.news.naver.com/mnews/article/629/0000556910",
+    "time": "2026-11-30 15:48:10"
+   },
+   {
+    "press": "이데일리",
+    "url": "https://n.news.naver.com/mnews/article/018/0006417649",
+    "time": "2026-11-30 15:33:10"
+   },
+   {
+    "press": "조세일보",
+    "url": "https://n.news.naver.com/mnews/article/123/0002395137",
+    "time": "2026-11-30 17:51:12"
+   }
+  ]
+ },
+ {
+  "id": "20261201-02",
+  "title": "핵 들고 국빈 된 김정은",
+  "caption": "<핵 들고 국빈 된 김정은>\n\n김정은 위원장, 첫 국빈 방중\n북한 최고 지도자로는 44년 만\n\n비핵화 요구는 사라졌다는 분석…\n우리 정부는 '대화 지지'만\n\n이게 정상인가요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 핵 묵인 신호다\n2 의례적 외교다\n\n📌 출처: 파이낸셜뉴스 11.30 · 조선일보 12.01 · 서울신문 11.30 · 연합뉴스 11.30\n📷 사진: xiquinhosilva, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-01T03:48:29",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "파이낸셜뉴스",
+    "url": "https://n.news.naver.com/mnews/article/014/0005611952",
+    "time": "2026-11-30 18:44:17"
+   },
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004012684",
+    "time": "2026-12-01 00:57:10"
+   },
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003704483",
+    "time": "2026-11-30 14:33:19"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016472372",
+    "time": "2026-11-30 18:39:43"
+   }
+  ]
+ },
+ {
+  "id": "20261201-03",
+  "title": "35년 만의 마약 전면전, 진짜일까",
+  "caption": "<35년 만의 마약 전면전, 진짜일까>\n\n대통령 입에서 나온 말\n\"…페이스로는 안 된다\"\n\n마약 사범 10년 새 거의 2배\n10대는 무려 5배…\n\n선포는 쉽다, 결과로 보여라\n출처: 노컷뉴스·이데일리 30일\n\n여러분 생각은? 댓글로 1 또는 2\n1 이번엔 다르다\n2 보여주기일 뿐\n\n📌 출처: 뉴스1 11.30 · 이데일리 11.30 · 노컷뉴스 11.30 · 중앙일보 11.30\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-01T03:53:02",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009317127",
+    "time": "2026-11-30 10:43:49"
+   },
+   {
+    "press": "이데일리",
+    "url": "https://n.news.naver.com/mnews/article/018/0006417770",
+    "time": "2026-11-30 18:02:16"
+   },
+   {
+    "press": "노컷뉴스",
+    "url": "https://n.news.naver.com/mnews/article/079/0004215453",
+    "time": "2026-11-30 18:24:15"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003568941",
+    "time": "2026-11-30 15:42:02"
+   }
+  ]
+ },
+ {
+  "id": "20261201-04",
+  "title": "SW 투자 확대 약속, 숫자는 어디에",
+  "caption": "<SW 투자 확대 약속, 숫자는 어디에>\n\n\"…든든히 뒷받침하겠다\"\n이 대통령 축사였다.\n\nAI 강국, SW 투자 확대…\n말은 좋은데\n얼마를, 언제까지?\n\n출처: KBS·헤럴드경제\n\n여러분 생각은? 댓글로 1 또는 2\n1 믿고 기다린다\n2 숫자부터 보자\n\n📌 출처: YTN 11.30 · 헤럴드경제 11.30 · KBS 11.30 · 파이낸셜뉴스 11.30\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-01T03:55:58",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "YTN",
+    "url": "https://n.news.naver.com/mnews/article/052/0002440222",
+    "time": "2026-11-30 18:41:16"
+   },
+   {
+    "press": "헤럴드경제",
+    "url": "https://n.news.naver.com/mnews/article/016/0002730556",
+    "time": "2026-11-30 17:20:10"
+   },
+   {
+    "press": "KBS",
+    "url": "https://n.news.naver.com/mnews/article/056/0012303906",
+    "time": "2026-11-30 17:20:28"
+   },
+   {
+    "press": "파이낸셜뉴스",
+    "url": "https://n.news.naver.com/mnews/article/014/0005611860",
+    "time": "2026-11-30 17:20:20"
+   }
+  ]
  }
 ]
