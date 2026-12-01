@@ -6113,5 +6113,107 @@
     "time": "2026-11-30 17:20:20"
    }
   ]
+ },
+ {
+  "id": "20261202-01",
+  "title": "통계 감사한 감사관 10명 중징계",
+  "caption": "<통계 감사한 감사관 10명 중징계>\n\n문 정부 통계 조작 의혹 감사팀\n파면 3·해임 2·강등 3·정직 2\n\n감사 결과로 11명이 재판 중인데\n이번엔 감사한 쪽이 징계…\n\n출처: 조선일보·연합뉴스 외\n\n여러분 생각은? 댓글로 1 또는 2\n1 정당한 문책이다\n2 감사 뒤집기다\n\n📌 출처: 국민일보 12.01 · 조선일보 12.02 · 조세일보 12.01 · 연합뉴스 12.01\n📷 사진: 会計検査院, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-02T03:20:15",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "국민일보",
+    "url": "https://n.news.naver.com/mnews/article/005/0001888449",
+    "time": "2026-12-01 07:44:08"
+   },
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004012920",
+    "time": "2026-12-02 00:54:22"
+   },
+   {
+    "press": "조세일보",
+    "url": "https://n.news.naver.com/mnews/article/123/0002395177",
+    "time": "2026-12-01 10:57:10"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016472648",
+    "time": "2026-12-01 07:00:01"
+   }
+  ]
+ },
+ {
+  "id": "20261202-02",
+  "title": "언론 4법, 공청회 한 번 없이?",
+  "caption": "<언론 4법, 공청회 한 번 없이?>\n\n언론 4법이 소위를 넘었다…\n신문협회는 '편집권 침해 우려'\n국민의힘은 '청와대 하명입법'\n\n민주당은 '공포 마케팅'이라 반박\n권력 감시는 누가 하나…\n출처: 중앙·연합·서울경제·데일리안\n\n여러분 생각은? 댓글로 1 또는 2\n1 언론 책임 강화다\n2 언론 길들이기다\n\n📌 출처: 중앙일보 12.01 · 연합뉴스 12.01 · 서울경제 12.01 · 데일리안 12.01\n📷 사진: ChongDae, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-02T03:24:18",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003569232",
+    "time": "2026-12-01 13:56:42"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016474564",
+    "time": "2026-12-01 16:49:43"
+   },
+   {
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004688196",
+    "time": "2026-12-01 16:46:06"
+   },
+   {
+    "press": "데일리안",
+    "url": "https://n.news.naver.com/mnews/article/119/0003161725",
+    "time": "2026-12-01 23:00:12"
+   }
+  ]
+ },
+ {
+  "id": "20261202-03",
+  "title": "가석방 없는 무기형, 이번엔 진짜일까",
+  "caption": "<가석방 없는 무기형, 이번엔 진짜일까>\n\n세종 중학교 흉기 사건…\n끝내 피해자가 숨졌다.\n\n고인의 명복을 빕니다.\n\n대통령은 무기형 도입 지시\n말 아닌 결과로 보여야…\n출처: 국민일보·연합뉴스\n\n여러분 생각은? 댓글로 1 또는 2\n1 찬성, 영구 격리 필요\n2 신중히, 제도 먼저\n\n📌 출처: 국민일보 12.01 · 뉴시스 12.01 · 아시아경제 12.01 · 연합뉴스 12.01\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-02T03:27:46",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "국민일보",
+    "url": "https://n.news.naver.com/mnews/article/005/0001888598",
+    "time": "2026-12-01 18:50:10"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014356456",
+    "time": "2026-12-01 15:18:09"
+   },
+   {
+    "press": "아시아경제",
+    "url": "https://n.news.naver.com/mnews/article/277/0005850177",
+    "time": "2026-12-01 11:10:45"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016473622",
+    "time": "2026-12-01 11:41:32"
+   }
+  ]
  }
 ]
