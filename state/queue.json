@@ -6380,5 +6380,141 @@
     "time": "2026-12-03 00:22:44"
    }
   ]
+ },
+ {
+  "id": "20261204-01",
+  "title": "대답해 달라는 말에도…",
+  "caption": "<대답해 달라는 말에도…>\n\n\"탄핵에 반대해 주십시오\"\n돌아온 말은\n\"이런 데서 그런 얘기\n하는 거 아니야\"\n\n재차 물었지만 답은 없었습니다\n사법부 독립 문제인데…\n그럼 언제 답하실 건가요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 분명히 답해야\n2 자리가 아니었다\n\n📌 출처: 조선일보 12.03 · 데일리안 12.02 · 중앙일보 12.03 · 매일신문 12.03\n📷 사진: 가물치스튜디오, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-04T03:06:34",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004013322",
+    "time": "2026-12-03 20:06:11"
+   },
+   {
+    "press": "데일리안",
+    "url": "https://n.news.naver.com/mnews/article/119/0003162198",
+    "time": "2026-12-02 23:00:14"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003570000",
+    "time": "2026-12-03 19:54:28"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001043949",
+    "time": "2026-12-03 21:24:08"
+   }
+  ]
+ },
+ {
+  "id": "20261204-02",
+  "title": "아시안게임 병역특례, 이제는?",
+  "caption": "<아시안게임 병역특례, 이제는?>\n\n금메달이면 특례…\n그 공식이 흔들립니다\n\n연구용역은 '제외' 제안\n아직 확정은 아닙니다\n\n병역 앞의 공정…\n이번에도 미룰 건가요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 이제는 제외해야\n2 지금처럼 유지\n\n📌 출처: 강원도민일보 12.03 · MBC 12.03 · 뉴스1 12.03 · 이데일리 12.03\n📷 사진: U.S. Army photo by Sgt. Taylor Zacherl, Public domain · 잘라서 글자 얹음",
+  "cards": 4,
+  "made": "2026-12-04T03:07:10",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "강원도민일보",
+    "url": "https://n.news.naver.com/mnews/article/654/0000215017",
+    "time": "2026-12-03 18:17:14"
+   },
+   {
+    "press": "MBC",
+    "url": "https://n.news.naver.com/mnews/article/214/0001539877",
+    "time": "2026-12-03 20:51:31"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009325747",
+    "time": "2026-12-03 16:12:01"
+   },
+   {
+    "press": "이데일리",
+    "url": "https://n.news.naver.com/mnews/article/018/0006419895",
+    "time": "2026-12-03 17:47:11"
+   }
+  ]
+ },
+ {
+  "id": "20261204-03",
+  "title": "65세 정년, 청년은요?",
+  "caption": "<65세 정년, 청년은요?>\n\n법안부터 나왔습니다.\n2037년 65세 정년.\n노사 합의는 불발…\n\n경제6단체는 중단 요구,\n한국노총도 보완 요구.\n청년의 한숨은 누가 듣나…\n(출처: KBS·뉴스1 등)\n\n여러분 생각은? 댓글로 1 또는 2\n1 지금 필요하다\n2 청년 대책 먼저\n\n📌 출처: KBS 12.03 · 노컷뉴스 12.03 · 뉴스1 12.03 · 세계일보 12.03\n📷 사진: 제주특별자치도청, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음 / Simon Villeneuve, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-04T03:08:09",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "KBS",
+    "url": "https://n.news.naver.com/mnews/article/056/0012306463",
+    "time": "2026-12-03 18:19:18"
+   },
+   {
+    "press": "노컷뉴스",
+    "url": "https://n.news.naver.com/mnews/article/079/0004216404",
+    "time": "2026-12-03 05:01:27"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009326070",
+    "time": "2026-12-03 18:52:45"
+   },
+   {
+    "press": "세계일보",
+    "url": "https://n.news.naver.com/mnews/article/022/0004180049",
+    "time": "2026-12-03 06:04:17"
+   }
+  ]
+ },
+ {
+  "id": "20261204-04",
+  "title": "첫 국민주권의 날, 반쪽 풍경",
+  "caption": "<첫 국민주권의 날, 반쪽 풍경>\n\n계엄 2년, 첫 기념식.\n대통령은 '철저한 단죄'…\n국민의힘은 불참.\n\n기념일마저 갈라서야 할까.\n통합은 어디쯤일까…\n\n출처: 서울신문·연합뉴스TV\n\n여러분 생각은? 댓글로 1 또는 2\n1 단죄가 먼저\n2 통합이 먼저\n\n📌 출처: 서울신문 12.03 · 연합뉴스TV 12.03 · 중앙일보 12.03 · 연합뉴스 12.03\n📷 사진: 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음 / Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-04T03:09:05",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003705851",
+    "time": "2026-12-03 19:47:08"
+   },
+   {
+    "press": "연합뉴스TV",
+    "url": "https://n.news.naver.com/mnews/article/422/0000932696",
+    "time": "2026-12-03 17:50:19"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003569777",
+    "time": "2026-12-03 05:50:01"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016479848",
+    "time": "2026-12-03 19:06:43"
+   }
+  ]
  }
 ]
