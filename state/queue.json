@@ -6516,5 +6516,34 @@
     "time": "2026-12-03 19:06:43"
    }
   ]
+ },
+ {
+  "id": "20261205-19",
+  "title": "강금실 후보자 베트남 법인 논란",
+  "caption": "<강금실 후보자 베트남 법인 논란>\n\n국정원장 후보자 강금실\n기후대사 시절 베트남 투자 의혹\n\n가족 법인 하노이 설립 보도\n강 후보자 측은 근거 없다 해명\n\n기후대사는 영리 추구 금지\n해명이 충분한지는 여러분 몫\n\n여러분 생각은? 댓글로 1 또는 2\n1 이해충돌 소지 있다\n2 근거 없는 의혹\n\n📌 출처: 조선일보 12.04 · TV조선 12.04 · 채널A 12.04\n📷 사진: NKSTTSSHNVN, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-05T09:19:47",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004013522",
+    "time": "2026-12-04 22:33:12"
+   },
+   {
+    "press": "TV조선",
+    "url": "https://n.news.naver.com/mnews/article/448/0000655410",
+    "time": "2026-12-04 21:11:59"
+   },
+   {
+    "press": "채널A",
+    "url": "https://n.news.naver.com/mnews/article/449/0000369692",
+    "time": "2026-12-04 19:26:35"
+   }
+  ]
  }
 ]
