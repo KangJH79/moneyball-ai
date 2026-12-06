@@ -6691,5 +6691,107 @@
     "time": "2026-12-05 14:24:12"
    }
   ]
+ },
+ {
+  "id": "20261207-01",
+  "title": "청와대 관저 1672일 만의 복귀",
+  "caption": "<청와대 관저 1672일 만의 복귀>\n\n이 대통령 부부, 청와대 관저 입주\n문재인 전 대통령 퇴임 후 1672일 만\n집무실 이전 후에도 1년여 출퇴근\n보수 길어진 이유는 훼손 정도 때문이라는 설명\n\n한남동 관저 활용은 아직 미정\n집은 완성, 이제 성과를 볼 차례\n\n여러분 생각은? 댓글로 1 또는 2\n1 국정에 집중해야\n2 민생 성과가 먼저\n\n📌 출처: 헤럴드경제 12.06 · 중앙일보 12.06 · 뉴스1 12.06 · 서울신문 12.06\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-07T03:07:51",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "헤럴드경제",
+    "url": "https://n.news.naver.com/mnews/article/016/0002733144",
+    "time": "2026-12-06 15:39:08"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003570428",
+    "time": "2026-12-06 16:55:12"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009329364",
+    "time": "2026-12-06 16:12:38"
+   },
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003706348",
+    "time": "2026-12-06 15:42:12"
+   }
+  ]
+ },
+ {
+  "id": "20261207-04",
+  "title": "강금실 국보법 입장",
+  "caption": "<강금실 국보법 입장>\n\n국정원장 후보자 강금실,\n국보법 폐지 반대 입장 표명.\n지명 후 처음 밝힌 입장입니다.\n\n국민의힘은 과거 논문을 문제 삼았죠.\n답은 11일 청문회에서 나옵니다.\n여러분 생각은 어떠세요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 청문회서 검증\n2 입장 변화 인정\n\n📌 출처: MBN 12.07 · 주간조선 12.06 · 연합뉴스 12.06 · 국민일보 12.06\n📷 사진: Simon Villeneuve, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-07T03:09:37",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "MBN",
+    "url": "https://n.news.naver.com/mnews/article/057/0001981454",
+    "time": "2026-12-07 00:25:08"
+   },
+   {
+    "press": "주간조선",
+    "url": "https://n.news.naver.com/mnews/article/053/0000063642",
+    "time": "2026-12-06 23:57:08"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016483025",
+    "time": "2026-12-06 20:20:12"
+   },
+   {
+    "press": "국민일보",
+    "url": "https://n.news.naver.com/mnews/article/005/0001889543",
+    "time": "2026-12-06 23:55:08"
+   }
+  ]
+ },
+ {
+  "id": "20261207-06",
+  "title": "인요한 적십자사 회장 무산",
+  "caption": "<인요한 적십자사 회장 무산>\n\n6월 회장으로 선출됐지만\n6개월 가까이 인준은 없었다\n선출된 회장이 인준 못 받은\n전례는 알려진 바 없다\n통합 인사라던 그 카드\n지도부 공백은 1년 넘게…\n11일 새 회장 선출 논의\n출처: 연합뉴스·조선일보 등\n\n여러분 생각은? 댓글로 1 또는 2\n1 인준 거부 납득\n2 통합 인사 후퇴\n\n📌 출처: 한국경제 12.06 · 조선일보 12.06 · 연합뉴스 12.06 · 문화일보 12.06\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 4,
+  "made": "2026-12-07T03:10:25",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "한국경제",
+    "url": "https://n.news.naver.com/mnews/article/015/0005362550",
+    "time": "2026-12-06 20:22:14"
+   },
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004013716",
+    "time": "2026-12-06 15:18:10"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016482303",
+    "time": "2026-12-06 06:00:02"
+   },
+   {
+    "press": "문화일보",
+    "url": "https://n.news.naver.com/mnews/article/021/0002838010",
+    "time": "2026-12-06 16:05:11"
+   }
+  ]
  }
 ]
