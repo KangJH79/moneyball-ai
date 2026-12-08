@@ -6958,5 +6958,161 @@
     "time": "2026-12-07 15:55:06"
    }
   ]
+ },
+ {
+  "id": "20261209-01",
+  "title": "육아휴직 내고 홀로 유학?",
+  "caption": "<육아휴직 내고 홀로 유학?>\n\n아내 육아 돕겠다던 휴직…\n그런데 싱가포르 6개월?\n\n주진우 의원이 제기한 의혹입니다\n급여 수령 여부는 확인 필요\n\n10일 청문회,\n똑바로 답해야 합니다\n\n출처: 이데일리·서울신문 12.08\n\n여러분 생각은? 댓글로 1 또는 2\n1 자료부터 공개하라\n2 청문회 듣고 판단\n\n📌 출처: 이데일리 12.08 · 연합뉴스 12.08 · 서울신문 12.08 · 아시아경제 12.08\n📷 사진: Winner0415, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · 잘라서 글자 얹음 / Simon Villeneuve, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-09T03:05:44",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "이데일리",
+    "url": "https://n.news.naver.com/mnews/article/018/0006422257",
+    "time": "2026-12-08 17:32:11"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016485364",
+    "time": "2026-12-08 06:30:01"
+   },
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003706992",
+    "time": "2026-12-08 14:04:17"
+   },
+   {
+    "press": "아시아경제",
+    "url": "https://n.news.naver.com/mnews/article/277/0005853538",
+    "time": "2026-12-08 14:40:48"
+   }
+  ]
+ },
+ {
+  "id": "20261209-02",
+  "title": "대법원장 탄핵, 이렇게 급할 일인가",
+  "caption": "<대법원장 탄핵, 이렇게 급할 일인가>\n\n민주당 \"조희대 탄핵안 금주 처리\"\n법사위 회부는 하지 않기로…\n국민의힘 의원 \"사실상 강제 퇴임\"\n중앙지법 판사들도 반대 의결\n민주당 \"헌법적 책임을 묻는 것\"\n기각되면… 책임은 누가 질까요?\n출처: 연합뉴스·뉴스1·오마이뉴스\n(2026.12.08)\n\n여러분 생각은? 댓글로 1 또는 2\n1 무리한 탄핵이다\n2 책임 물어야 한다\n\n📌 출처: 뉴스1 12.08 · 연합뉴스 12.08 · 매일신문 12.08 · YTN 12.08\n📷 사진: 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음 / 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음 / 국민의힘TV, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / Seoul Institute, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 8,
+  "made": "2026-12-09T03:06:46",
+  "status": "ready",
+  "template": "list",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009333886",
+    "time": "2026-12-08 21:05:05"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016487647",
+    "time": "2026-12-08 21:21:24"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001044754",
+    "time": "2026-12-08 21:10:12"
+   },
+   {
+    "press": "YTN",
+    "url": "https://n.news.naver.com/mnews/article/052/0002443623",
+    "time": "2026-12-08 10:43:49"
+   },
+   {
+    "press": "오마이뉴스",
+    "url": "https://n.news.naver.com/mnews/article/047/0002538818",
+    "time": "2026-12-08 17:41:11"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009332518",
+    "time": "2026-12-08 11:42:46"
+   },
+   {
+    "press": "프레시안",
+    "url": "https://n.news.naver.com/mnews/article/002/0002469369",
+    "time": "2026-12-07 20:12:16"
+   },
+   {
+    "press": "미디어오늘",
+    "url": "https://n.news.naver.com/mnews/article/006/0000139181",
+    "time": "2026-12-08 21:45:08"
+   }
+  ]
+ },
+ {
+  "id": "20261209-03",
+  "title": "특수본 간 대통령, 격려였을까",
+  "caption": "<특수본 간 대통령, 격려였을까>\n\n수사본부를 찾은 대통령\n\"격려 방문\"이라는데…\n\n국민의힘은\n\"수사 개입\"이라 비판\n청와대는 \"책무\" 반박\n\n수사 중립, 괜찮습니까?\n\n여러분 생각은? 댓글로 1 또는 2\n1 수사 개입이다\n2 대통령의 책무다\n\n📌 출처: 프레시안 12.07 · 미디어오늘 12.08 · 노컷뉴스 12.09 · KBS 12.08\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-09T03:07:24",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "프레시안",
+    "url": "https://n.news.naver.com/mnews/article/002/0002469369",
+    "time": "2026-12-07 20:12:16"
+   },
+   {
+    "press": "미디어오늘",
+    "url": "https://n.news.naver.com/mnews/article/006/0000139181",
+    "time": "2026-12-08 21:45:08"
+   },
+   {
+    "press": "노컷뉴스",
+    "url": "https://n.news.naver.com/mnews/article/079/0004218258",
+    "time": "2026-12-09 01:04:12"
+   },
+   {
+    "press": "KBS",
+    "url": "https://n.news.naver.com/mnews/article/056/0012309443",
+    "time": "2026-12-08 23:18:37"
+   }
+  ]
+ },
+ {
+  "id": "20261209-04",
+  "title": "기각되면 책임질 겁니까",
+  "caption": "<기각되면 책임질 겁니까>\n\n대법원장 탄핵안이\n공개됐습니다…\n\n야권은 말합니다.\n법 위반 하나 못 밝혔다고.\n\n그렇게 자신 있다면\n기각 뒤 책임은요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 무리한 탄핵\n2 필요한 탄핵\n\n📌 출처: YTN 12.08 · 오마이뉴스 12.08 · 뉴스1 12.08 · 뉴시스 12.08\n📷 사진: 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음 / Seoul Institute, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-09T03:07:48",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "YTN",
+    "url": "https://n.news.naver.com/mnews/article/052/0002443623",
+    "time": "2026-12-08 10:43:49"
+   },
+   {
+    "press": "오마이뉴스",
+    "url": "https://n.news.naver.com/mnews/article/047/0002538818",
+    "time": "2026-12-08 17:41:11"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009332518",
+    "time": "2026-12-08 11:42:46"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014370966",
+    "time": "2026-12-08 17:09:39"
+   }
+  ]
  }
 ]
