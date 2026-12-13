@@ -7406,5 +7406,161 @@
     "time": "2026-12-12 19:54:33"
    }
   ]
+ },
+ {
+  "id": "20261214-01",
+  "title": "투기는 잡겠다는데, 전세는?",
+  "caption": "<투기는 잡겠다는데, 전세는?>\n\n이번엔 투기 전담기구…\n투기 이익 이상을\n환수하겠다고 했다\n\n서울 전셋값은\n96주 연속 올랐는데…\n무주택자 한숨은요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 꼭 필요하다\n2 옥상옥이다\n\n📌 출처: 중앙일보 12.13 · 동아일보 12.13 · 더팩트 12.13 · 서울신문 12.14\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-14T06:26:49",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003572066",
+    "time": "2026-12-13 09:19:23"
+   },
+   {
+    "press": "동아일보",
+    "url": "https://n.news.naver.com/mnews/article/020/0003769375",
+    "time": "2026-12-13 19:46:18"
+   },
+   {
+    "press": "더팩트",
+    "url": "https://n.news.naver.com/mnews/article/629/0000561170",
+    "time": "2026-12-13 16:27:10"
+   },
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003708484",
+    "time": "2026-12-14 05:02:32"
+   }
+  ]
+ },
+ {
+  "id": "20261214-03",
+  "title": "허위사실 엄벌, 잣대는 같나",
+  "caption": "<허위사실 엄벌, 잣대는 같나>\n\n허위 선동은 사회악…\n대통령의 말입니다.\n\n26분 뒤 한준호 후보자도\n책임을 묻겠다 했죠.\n\n그런데 멈춰 선\n그 선거법 재판은요…?\n\n여러분 생각은? 댓글로 1 또는 2\n1 대통령 재판부터\n2 허위 선동부터\n\n📌 출처: YTN 12.13 · 디지털타임스 12.13 · 주간조선 12.13 · 연합뉴스 12.13\n📷 사진: 국민의힘TV, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-14T06:28:23",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "YTN",
+    "url": "https://n.news.naver.com/mnews/article/052/0002446034",
+    "time": "2026-12-13 10:38:25"
+   },
+   {
+    "press": "디지털타임스",
+    "url": "https://n.news.naver.com/mnews/article/029/0003064267",
+    "time": "2026-12-13 19:17:03"
+   },
+   {
+    "press": "주간조선",
+    "url": "https://n.news.naver.com/mnews/article/053/0000063824",
+    "time": "2026-12-13 12:21:08"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016495975",
+    "time": "2026-12-13 11:59:16"
+   }
+  ]
+ },
+ {
+  "id": "20261214-04",
+  "title": "대법원장까지… 반대 목소리",
+  "caption": "<대법원장까지… 반대 목소리>\n\n사법부 수장까지 탄핵… 괜찮을까요.\n오세훈 시장은 1인 시위에 나섰고,\n민주당 곽상언 의원도 반대했습니다.\n범여 5당은 “불가피했다”는 입장.\n이제 공은 헌법재판소로 넘어갔습니다.\n여러분의 생각은 어떠신가요?\n출처: 뉴시스·중앙일보·SBS (12/13)\n\n여러분 생각은? 댓글로 1 또는 2\n1 헌재가 기각해야\n2 책임 물어야\n\n📌 출처: MBC 12.13 · 중앙일보 12.13 · 뉴시스 12.13 · SBS 12.13\n📷 사진: 서울의소리 Voice of Seoul News, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 최광모 (Choe Kwangmo), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · 잘라서 글자 얹음 / MBC PD Note, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / Seoul Institute, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 8,
+  "made": "2026-12-14T06:29:41",
+  "status": "ready",
+  "template": "list",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "MBC",
+    "url": "https://n.news.naver.com/mnews/article/214/0001541800",
+    "time": "2026-12-13 15:03:42"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003572131",
+    "time": "2026-12-13 16:17:57"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014380273",
+    "time": "2026-12-13 13:54:49"
+   },
+   {
+    "press": "SBS",
+    "url": "https://n.news.naver.com/mnews/article/055/0001410157",
+    "time": "2026-12-13 14:16:19"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014380520",
+    "time": "2026-12-13 17:31:03"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009342098",
+    "time": "2026-12-13 13:24:51"
+   },
+   {
+    "press": "문화일보",
+    "url": "https://n.news.naver.com/mnews/article/021/0002839683",
+    "time": "2026-12-13 22:30:13"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003572090",
+    "time": "2026-12-13 13:03:33"
+   }
+  ]
+ },
+ {
+  "id": "20261214-05",
+  "title": "당론은 당론, 선 넘지 마라?",
+  "caption": "<당론은 당론, 선 넘지 마라?>\n\n김민석 민주당 대표가\n\"당론은 당론\"이랍니다\n\n탄핵 이탈표를\n겨냥했다는 해석…\n\n생각이 다르면\n선을 넘은 걸까요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 소신은 존중해야\n2 당론은 따라야\n\n📌 출처: 문화일보 12.13 · 중앙일보 12.13 · 서울신문 12.14 · 프레시안 12.13\n📷 사진: 서울의소리 Voice of Seoul News, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-14T06:30:34",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "문화일보",
+    "url": "https://n.news.naver.com/mnews/article/021/0002839683",
+    "time": "2026-12-13 22:30:13"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003572090",
+    "time": "2026-12-13 13:03:33"
+   },
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003708491",
+    "time": "2026-12-14 05:02:50"
+   },
+   {
+    "press": "프레시안",
+    "url": "https://n.news.naver.com/mnews/article/002/0002470245",
+    "time": "2026-12-13 18:15:19"
+   }
+  ]
  }
 ]
