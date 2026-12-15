@@ -7562,5 +7562,107 @@
     "time": "2026-12-13 18:15:19"
    }
   ]
+ },
+ {
+  "id": "20261216-01",
+  "title": "15만 시민의 서명",
+  "caption": "<15만 시민의 서명>\n\n한동훈 의원 서명운동 시작\n조희대 탄핵 철회 요구\n한준호 임명 철회도 함께\n\n16일 새벽 15만 1천여 명\n헌재·국회·청와대에 제출 예정\n여러분의 생각은 어떤가요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 서명에 동참한다\n2 더 지켜본다\n\n📌 출처: 중앙일보 12.14 · 시사저널 12.15 · 매일신문 12.16 · JIBS 12.15\n📷 사진: 국민의힘TV, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-16T03:27:39",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003572447",
+    "time": "2026-12-14 23:43:01"
+   },
+   {
+    "press": "시사저널",
+    "url": "https://n.news.naver.com/mnews/article/586/0000144439",
+    "time": "2026-12-15 19:00:12"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001046106",
+    "time": "2026-12-16 02:10:12"
+   },
+   {
+    "press": "JIBS",
+    "url": "https://n.news.naver.com/mnews/article/661/0000088061",
+    "time": "2026-12-15 10:34:16"
+   }
+  ]
+ },
+ {
+  "id": "20261216-02",
+  "title": "시국선언 '복붙' 발언 논란",
+  "caption": "<시국선언 '복붙' 발언 논란>\n\n대학가 시국선언을 두고\n민주당 의원들이 의문을 제기했다.\n\n김동아 의원은 '복붙' 형식으로\n퍼지고 있다는 얘기를 소개했고,\n국민의힘은 학생 모욕이라 반발했다.\n\n여러분 생각은 어떤가?\n\n여러분 생각은? 댓글로 1 또는 2\n1 학생 폄훼 맞다\n2 정당한 문제 제기\n\n📌 출처: 한국일보 12.15 · 오마이뉴스 12.15 · 매일신문 12.15 · 미디어오늘 12.15\n📷 사진: 서울의소리 Voice of Seoul News, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-16T03:29:46",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "한국일보",
+    "url": "https://n.news.naver.com/mnews/article/469/0000971481",
+    "time": "2026-12-15 12:11:11"
+   },
+   {
+    "press": "오마이뉴스",
+    "url": "https://n.news.naver.com/mnews/article/047/0002539640",
+    "time": "2026-12-15 17:21:18"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001046064",
+    "time": "2026-12-15 17:09:08"
+   },
+   {
+    "press": "미디어오늘",
+    "url": "https://n.news.naver.com/mnews/article/006/0000139285",
+    "time": "2026-12-15 17:40:11"
+   }
+  ]
+ },
+ {
+  "id": "20261216-05",
+  "title": "G20 무대, 이 대통령의 승부수",
+  "caption": "<G20 무대, 이 대통령의 승부수>\n\n14일 마이애미 G20 제1세션\n\n\"G20을 다시 위대하게\"\n트럼프 구호를 빌린 마무리\n\n트럼프 대통령은 \"Very nice\"\n\n출처: 서울경제·머니투데이\n\n여러분 생각은? 댓글로 1 또는 2\n1 실리 챙긴 외교\n2 과한 맞장구\n\n📌 출처: 중앙일보 12.16 · 서울경제 12.15 · 머니투데이 12.15 · 매일신문 12.15\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-16T03:39:55",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003572810",
+    "time": "2026-12-16 00:06:52"
+   },
+   {
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004692774",
+    "time": "2026-12-15 02:18:16"
+   },
+   {
+    "press": "머니투데이",
+    "url": "https://n.news.naver.com/mnews/article/008/0005455473",
+    "time": "2026-12-15 11:49:47"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001045860",
+    "time": "2026-12-15 02:21:10"
+   }
+  ]
  }
 ]
