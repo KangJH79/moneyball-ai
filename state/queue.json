@@ -7834,5 +7834,141 @@
     "time": "2026-12-16 19:12:07"
    }
   ]
+ },
+ {
+  "id": "20261221-01",
+  "title": "대통령 지지율 29.3%",
+  "caption": "<대통령 지지율 29.3%>\n\n4주 연속 하락…\n취임 후 최저치\n\n부정평가 68.9%\n호남도 14.2%p 하락\n\n여러분 생각은?\n\n여러분 생각은? 댓글로 1 또는 2\n1 민심 경고다\n2 일시적 변동\n\n📌 출처: 디지털타임스 12.21 · 중앙일보 12.21 · 문화일보 12.21 · 경향신문 12.21\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-21T08:17:59",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "디지털타임스",
+    "url": "https://n.news.naver.com/mnews/article/029/0003065452",
+    "time": "2026-12-21 08:01:26"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003574004",
+    "time": "2026-12-21 07:54:32"
+   },
+   {
+    "press": "문화일보",
+    "url": "https://n.news.naver.com/mnews/article/021/0002841363",
+    "time": "2026-12-21 07:32:16"
+   },
+   {
+    "press": "경향신문",
+    "url": "https://n.news.naver.com/mnews/article/032/0003490188",
+    "time": "2026-12-21 07:51:00"
+   }
+  ]
+ },
+ {
+  "id": "20261221-02",
+  "title": "청와대·국회 세종 이전 발언",
+  "caption": "<청와대·국회 세종 이전 발언>\n\n이 대통령이 엑스에 글을 올렸다.\n\"청와대도 국회도 세종으로 이전합니다\"\n청와대는 임기 안 이전이 목표라고 했다.\n\n한은은 독립성을 이유로 반대 중.\n23일 이전 계획이 공개된다.\n\n여러분 생각은 어떤가요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 임기 내 이전 찬성\n2 한은 이전 반대\n\n📌 출처: 동아일보 12.20 · 조세일보 12.21 · JIBS 12.20 · 주간조선 12.21\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-21T08:18:46",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "동아일보",
+    "url": "https://n.news.naver.com/mnews/article/020/0003771092",
+    "time": "2026-12-20 19:51:07"
+   },
+   {
+    "press": "조세일보",
+    "url": "https://n.news.naver.com/mnews/article/123/0002396578",
+    "time": "2026-12-21 07:31:08"
+   },
+   {
+    "press": "JIBS",
+    "url": "https://n.news.naver.com/mnews/article/661/0000088361",
+    "time": "2026-12-20 21:19:13"
+   },
+   {
+    "press": "주간조선",
+    "url": "https://n.news.naver.com/mnews/article/053/0000064008",
+    "time": "2026-12-21 01:42:08"
+   }
+  ]
+ },
+ {
+  "id": "20261221-03",
+  "title": "한은 지방 이전 논란",
+  "caption": "<한은 지방 이전 논란>\n\n이 대통령, 이틀 연속 SNS 직격\n\"독립성 때문에요?\"\n대구·세종 첫 언급\n\n한은 노조는 집회 이어 가는 중\n23일 이전 대상 발표\n한은은 포함될까?\n여러분 생각은 댓글로\n\n여러분 생각은? 댓글로 1 또는 2\n1 예외 없이 이전\n2 독립성 고려해야\n\n📌 출처: 연합뉴스TV 12.20 · MBN 12.21 · 뉴스1 12.20 · 더스쿠프 12.21\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-21T08:19:25",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "연합뉴스TV",
+    "url": "https://n.news.naver.com/mnews/article/422/0000938142",
+    "time": "2026-12-20 13:33:09"
+   },
+   {
+    "press": "MBN",
+    "url": "https://n.news.naver.com/mnews/article/057/0001983504",
+    "time": "2026-12-21 07:33:06"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009354998",
+    "time": "2026-12-20 14:12:42"
+   },
+   {
+    "press": "더스쿠프",
+    "url": "https://n.news.naver.com/mnews/article/665/0000008811",
+    "time": "2026-12-21 05:31:07"
+   }
+  ]
+ },
+ {
+  "id": "20261221-04",
+  "title": "성장통이라는데, 책임은?",
+  "caption": "<성장통이라는데, 책임은?>\n\n김민석 대표, 대법원장 탄핵은\n\"민주주의 성장통\"이라 했습니다.\n\n대학가 반대 목소리엔\n\"무겁게 경청\"이라면서\n기각 시 책임 질문엔\n\"예단할 필요 없다\"…\n여러분 생각은 어떠세요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 당이 책임져야\n2 결과 보고 판단\n\n📌 출처: 경기일보 12.20 · 뉴스1 12.20 · 동아일보 12.20 · 미디어오늘 12.20\n📷 사진: 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-21T08:19:57",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "경기일보",
+    "url": "https://n.news.naver.com/mnews/article/666/0000137447",
+    "time": "2026-12-20 11:21:07"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009354952",
+    "time": "2026-12-20 13:34:03"
+   },
+   {
+    "press": "동아일보",
+    "url": "https://n.news.naver.com/mnews/article/020/0003771029",
+    "time": "2026-12-20 11:39:12"
+   },
+   {
+    "press": "미디어오늘",
+    "url": "https://n.news.naver.com/mnews/article/006/0000139350",
+    "time": "2026-12-20 12:18:18"
+   }
+  ]
  }
 ]
