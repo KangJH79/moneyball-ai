@@ -7909,7 +7909,7 @@
   "caption": "<한은 지방 이전 논란>\n\n이 대통령, 이틀 연속 SNS 직격\n\"독립성 때문에요?\"\n대구·세종 첫 언급\n\n한은 노조는 집회 이어 가는 중\n23일 이전 대상 발표\n한은은 포함될까?\n여러분 생각은 댓글로\n\n여러분 생각은? 댓글로 1 또는 2\n1 예외 없이 이전\n2 독립성 고려해야\n\n📌 출처: 연합뉴스TV 12.20 · MBN 12.21 · 뉴스1 12.20 · 더스쿠프 12.21\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
   "cards": 5,
   "made": "2026-12-21T08:19:25",
-  "status": "ready",
+  "status": "failed",
   "template": "react",
   "deliverable": null,
   "guide_url": null,
@@ -7935,7 +7935,9 @@
     "url": "https://n.news.naver.com/mnews/article/665/0000008811",
     "time": "2026-12-21 05:31:07"
    }
-  ]
+  ],
+  "error": "HTTP 400 code=9007 sub=2207027 Media ID is not available",
+  "failed_at": "2026-12-21T15:30:20+09:00"
  },
  {
   "id": "20261221-04",
