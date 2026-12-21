@@ -7971,5 +7971,141 @@
     "time": "2026-12-20 12:18:18"
    }
   ]
+ },
+ {
+  "id": "20261222-01",
+  "title": "여권 우군의 경고, 큰 위기",
+  "caption": "<여권 우군의 경고, 큰 위기>\n\n이 대통령 지지율 29.3%…\n리얼미터 기준 처음 20%대.\n\n방송인 김어준 씨도\n\"큰 위기입니다\"라고 했다.\n\n이 경고, 어떻게 보시나요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 일시적 하락\n2 민심 이탈 시작\n\n📌 출처: JTBC 12.21 · 매일신문 12.21 · 주간조선 12.21 · 매일경제 12.21",
+  "cards": 5,
+  "made": "2026-12-22T00:36:43",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "JTBC",
+    "url": "https://n.news.naver.com/mnews/article/437/0000526626",
+    "time": "2026-12-21 16:22:07"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001046972",
+    "time": "2026-12-21 14:01:06"
+   },
+   {
+    "press": "주간조선",
+    "url": "https://n.news.naver.com/mnews/article/053/0000064027",
+    "time": "2026-12-21 13:53:09"
+   },
+   {
+    "press": "매일경제",
+    "url": "https://n.news.naver.com/mnews/article/009/0005780582",
+    "time": "2026-12-21 11:35:08"
+   }
+  ]
+ },
+ {
+  "id": "20261222-02",
+  "title": "한은 이전 반발, 청와대의 답",
+  "caption": "<한은 이전 반발, 청와대의 답>\n\n청와대가 한은 반발을\n'집단행동'이라 규정했다.\n\n\"이해하지 못하리라…\"\n\n독립성 우려는 무관하다며\n선을 그었는데…\n23일 발표, 지켜봅니다.\n\n여러분 생각은? 댓글로 1 또는 2\n1 국가 시책이니 따라야\n2 독립성 우려도 따져야\n\n📌 출처: 조선일보 12.21 · 아시아경제 12.21 · 강원도민일보 12.22 · 조선비즈 12.21\n📷 사진: Lawrence Jackson, Public domain · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-22T00:37:46",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004016624",
+    "time": "2026-12-21 14:01:17"
+   },
+   {
+    "press": "아시아경제",
+    "url": "https://n.news.naver.com/mnews/article/277/0005859093",
+    "time": "2026-12-21 12:25:32"
+   },
+   {
+    "press": "강원도민일보",
+    "url": "https://n.news.naver.com/mnews/article/654/0000218414",
+    "time": "2026-12-22 00:08:17"
+   },
+   {
+    "press": "조선비즈",
+    "url": "https://n.news.naver.com/mnews/article/366/0001212974",
+    "time": "2026-12-21 11:09:11"
+   }
+  ]
+ },
+ {
+  "id": "20261222-04",
+  "title": "비법조인 재판관 3명 법안",
+  "caption": "<비법조인 재판관 3명 법안>\n\n법사위가 21일 상정했다…\n비법조인 재판관 3명 이상\n헌법 111조와 충돌 논란\n조희대 탄핵 심판을 앞둔 때\n\n왜 하필 지금일까…\n출처: 뉴스1·중앙·뉴시스\n\n여러분 생각은? 댓글로 1 또는 2\n1 헌재 압박용이다\n2 다양성 확보다\n\n📌 출처: 뉴스1 12.21 · 중앙일보 12.21 · 세계일보 12.21 · 뉴시스 12.21\n📷 사진: 서울의소리 Voice of Seoul News, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / Simon Villeneuve, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-22T00:40:07",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009357514",
+    "time": "2026-12-21 17:28:03"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003574166",
+    "time": "2026-12-21 17:49:37"
+   },
+   {
+    "press": "세계일보",
+    "url": "https://n.news.naver.com/mnews/article/022/0004184744",
+    "time": "2026-12-21 18:44:08"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014396819",
+    "time": "2026-12-21 14:08:27"
+   }
+  ]
+ },
+ {
+  "id": "20261222-05",
+  "title": "지방의원 평가 40%는 당 기여도",
+  "caption": "<지방의원 평가 40%는 당 기여도>\n\n집회·1인 시위도 점수에 넣었다\n책임당원 모집에도 20점\n의정활동은 180점, 60%\n당 안에서도 줄 세우기 우려\n\n의정 성과가 먼저일까요?\n당 충성이 먼저일까요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 투쟁력 강화\n2 줄 세우기\n\n📌 출처: 서울경제 12.21 · 강원도민일보 12.22 · 세계일보 12.21 · 뉴시스 12.21\n📷 사진: 고려, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-22T00:40:54",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004695189",
+    "time": "2026-12-21 18:35:11"
+   },
+   {
+    "press": "강원도민일보",
+    "url": "https://n.news.naver.com/mnews/article/654/0000218426",
+    "time": "2026-12-22 00:08:42"
+   },
+   {
+    "press": "세계일보",
+    "url": "https://n.news.naver.com/mnews/article/022/0004184638",
+    "time": "2026-12-21 13:00:09"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014396357",
+    "time": "2026-12-21 11:57:41"
+   }
+  ]
  }
 ]
