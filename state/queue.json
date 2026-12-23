@@ -8263,5 +8263,141 @@
     "time": "2026-12-22 17:37:12"
    }
   ]
+ },
+ {
+  "id": "20261224-02",
+  "title": "법정에서 맞붙은 장동혁·한동훈",
+  "caption": "<법정에서 맞붙은 장동혁·한동훈>\n\n장동혁 대표 직접 출석\n\"최악의 해당행위\"라고 주장\n\n한동훈 의원은 불출석\n청와대 앞에서 1인 시위\n\n재판부는 양쪽 모두에 의문 제기\n여러분 생각은 어떠신가요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 제명은 정당하다\n2 공정성이 문제다\n\n📌 출처: 노컷뉴스 12.23 · 서울경제 12.24 · 아시아경제 12.23 · 세계일보 12.23\n📷 사진: 국민의힘TV, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-24T07:11:59",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "노컷뉴스",
+    "url": "https://n.news.naver.com/mnews/article/079/0004223396",
+    "time": "2026-12-23 16:48:10"
+   },
+   {
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004696150",
+    "time": "2026-12-24 06:31:16"
+   },
+   {
+    "press": "아시아경제",
+    "url": "https://n.news.naver.com/mnews/article/277/0005860443",
+    "time": "2026-12-23 18:37:20"
+   },
+   {
+    "press": "세계일보",
+    "url": "https://n.news.naver.com/mnews/article/022/0004185214",
+    "time": "2026-12-23 07:26:13"
+   }
+  ]
+ },
+ {
+  "id": "20261224-03",
+  "title": "진보정당도 \"철회하라\"",
+  "caption": "<진보정당도 \"철회하라\">\n\n정의당이 민주당에 던졌다\n민주주의냐, 민주당이냐\n\n갤럽 반대 54% 찬성 32%\n주최 측 추산 8500명 집결\n\n민주당 지도부는 철회론을 일축했다\n여러분 생각은 어떻습니까\n\n여러분 생각은? 댓글로 1 또는 2\n1 탄핵 철회해야\n2 끝까지 가야\n\n📌 출처: SBS 12.23 · 조선비즈 12.23 · 동아일보 12.23 · TV조선 12.23\n📷 사진: 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-24T07:12:35",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "SBS",
+    "url": "https://n.news.naver.com/mnews/article/055/0001412687",
+    "time": "2026-12-23 20:07:31"
+   },
+   {
+    "press": "조선비즈",
+    "url": "https://n.news.naver.com/mnews/article/366/0001213718",
+    "time": "2026-12-23 20:32:12"
+   },
+   {
+    "press": "동아일보",
+    "url": "https://n.news.naver.com/mnews/article/020/0003772053",
+    "time": "2026-12-23 18:19:13"
+   },
+   {
+    "press": "TV조선",
+    "url": "https://n.news.naver.com/mnews/article/448/0000659398",
+    "time": "2026-12-23 23:36:41"
+   }
+  ]
+ },
+ {
+  "id": "20261224-04",
+  "title": "대학생은 거리로, 당은 대기",
+  "caption": "<대학생은 거리로, 당은 대기>\n\n23일 대학생 국회 행진\n정치인 면담은 거절당했다\n지도부는 국회 경내 대기\n철회는 '재론 여지 없다'\n민주당 지지율 28.5%(KSOI)\n\n여러분 생각은 어떤가요?\n출처: 한국일보·서울경제\n\n여러분 생각은? 댓글로 1 또는 2\n1 철회해야 한다\n2 끝까지 밀고 가야\n\n📌 출처: 한국일보 12.24 · 서울경제 12.24 · 아이뉴스24 12.23 · 경향신문 12.23\n📷 사진: 서울의소리 Voice of Seoul News, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-24T07:13:12",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "한국일보",
+    "url": "https://n.news.naver.com/mnews/article/469/0000973344",
+    "time": "2026-12-24 04:31:21"
+   },
+   {
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004696153",
+    "time": "2026-12-24 06:40:17"
+   },
+   {
+    "press": "아이뉴스24",
+    "url": "https://n.news.naver.com/mnews/article/031/0001086761",
+    "time": "2026-12-23 18:37:10"
+   },
+   {
+    "press": "경향신문",
+    "url": "https://n.news.naver.com/mnews/article/032/0003490963",
+    "time": "2026-12-23 21:04:00"
+   }
+  ]
+ },
+ {
+  "id": "20261224-05",
+  "title": "지지율 28.1%, 첫 20%대",
+  "caption": "<지지율 28.1%, 첫 20%대>\n\n이 대통령 긍정 28.1%, 부정 68.4%\n정기조사 시작 이후 처음입니다.\n\n민주당 28.5%, 국민의힘 41.1%\n중도층에서도 처음 역전됐습니다.\n\n못하는 분야 1위는 국민통합(20.8%)\n출처: 국민일보·뉴스1·시사저널·JIBS\n\n여러분 생각은? 댓글로 1 또는 2\n1 인사·탄핵 강행\n2 일시적 흔들림\n\n📌 출처: 국민일보 12.23 · 뉴스1 12.23 · 시사저널 12.23 · JIBS 12.23\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-24T07:13:48",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "국민일보",
+    "url": "https://n.news.naver.com/mnews/article/005/0001893092",
+    "time": "2026-12-23 18:39:08"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009361117",
+    "time": "2026-12-23 11:01:50"
+   },
+   {
+    "press": "시사저널",
+    "url": "https://n.news.naver.com/mnews/article/586/0000144952",
+    "time": "2026-12-23 11:28:18"
+   },
+   {
+    "press": "JIBS",
+    "url": "https://n.news.naver.com/mnews/article/661/0000088532",
+    "time": "2026-12-23 13:22:12"
+   }
+  ]
  }
 ]
