@@ -8610,7 +8610,7 @@
   "caption": "<전남대의 밤, 청년이 답했다>\n\n비 오는 추운 밤에도\n5·18광장에 모인 학생들…\n찬성 1914명, 91%\n\n돌아온 말은 '학생답지 못하다'\n글쎄요…\n스스로 묻고 표결한 것,\n그게 학생다움 아닐까요\n\n여러분 생각은? 댓글로 1 또는 2\n1 용기 있는 목소리\n2 동의하기 어렵다\n\n📌 출처: 한국경제TV 12.25 · 헤럴드경제 12.25 · 서울신문 12.25 · 한국경제 12.25\n📷 사진: kbc광주방송, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 국민의힘TV, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / U.S. Department of Justice - Internation, Public domain · 잘라서 글자 얹음",
   "cards": 5,
   "made": "2026-12-26T10:29:57",
-  "status": "ready",
+  "status": "failed",
   "template": "react",
   "deliverable": null,
   "guide_url": null,
@@ -8636,7 +8636,9 @@
     "url": "https://n.news.naver.com/mnews/article/015/0005369728",
     "time": "2026-12-25 12:24:17"
    }
-  ]
+  ],
+  "error": "카드 그림 주소 안 열림 3장",
+  "failed_at": "2026-12-26T15:30:46+09:00"
  },
  {
   "id": "20261226-04",
