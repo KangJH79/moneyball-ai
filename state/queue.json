@@ -8535,5 +8535,141 @@
     "time": "2026-12-24 13:50:08"
    }
   ]
+ },
+ {
+  "id": "20261226-01",
+  "title": "죽창까지 나온 한은 이전",
+  "caption": "<죽창까지 나온 한은 이전>\n\n한은 본점을 세종으로?\n노조는 거세게 반발\n여당은 근거를 대라는데\n\n그런데 말입니다…\n옮겨야 할 근거 역시\n국민 앞에 나와야죠\n\n여러분 생각은? 댓글로 1 또는 2\n1 옮기는 게 맞다\n2 서울에 남아야\n\n📌 출처: TV조선 12.25 · 데일리안 12.25 · 서울경제 12.25 · 문화일보 12.26\n📷 사진: 고려, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-26T10:28:20",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "TV조선",
+    "url": "https://n.news.naver.com/mnews/article/448/0000659746",
+    "time": "2026-12-25 19:26:02"
+   },
+   {
+    "press": "데일리안",
+    "url": "https://n.news.naver.com/mnews/article/119/0003170704",
+    "time": "2026-12-25 17:09:08"
+   },
+   {
+    "press": "서울경제",
+    "url": "https://n.news.naver.com/mnews/article/011/0004696607",
+    "time": "2026-12-25 18:47:12"
+   },
+   {
+    "press": "문화일보",
+    "url": "https://n.news.naver.com/mnews/article/021/0002842607",
+    "time": "2026-12-26 08:36:15"
+   }
+  ]
+ },
+ {
+  "id": "20261226-02",
+  "title": "학생답지 못하다니요",
+  "caption": "<학생답지 못하다니요>\n\n전남대 학생총회,\n탄핵소추 규탄안 91% 가결.\n\n이개호 민주당 의원은\n\"학생답지 못한 일\"이라고.\n\n생각이 다르면\n꾸중부터 해야 할까요…\n\n여러분 생각은? 댓글로 1 또는 2\n1 학생 훈계다\n2 할 수 있는 비판\n\n📌 출처: 동아일보 12.25 · 중앙일보 12.25 · 연합뉴스 12.25 · 매일경제 12.25\n📷 사진: kbc광주방송, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-26T10:28:52",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "동아일보",
+    "url": "https://n.news.naver.com/mnews/article/020/0003772503",
+    "time": "2026-12-25 10:16:13"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003575245",
+    "time": "2026-12-25 16:47:24"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016520429",
+    "time": "2026-12-25 15:57:40"
+   },
+   {
+    "press": "매일경제",
+    "url": "https://n.news.naver.com/mnews/article/009/0005782830",
+    "time": "2026-12-25 17:35:24"
+   }
+  ]
+ },
+ {
+  "id": "20261226-03",
+  "title": "전남대의 밤, 청년이 답했다",
+  "caption": "<전남대의 밤, 청년이 답했다>\n\n비 오는 추운 밤에도\n5·18광장에 모인 학생들…\n찬성 1914명, 91%\n\n돌아온 말은 '학생답지 못하다'\n글쎄요…\n스스로 묻고 표결한 것,\n그게 학생다움 아닐까요\n\n여러분 생각은? 댓글로 1 또는 2\n1 용기 있는 목소리\n2 동의하기 어렵다\n\n📌 출처: 한국경제TV 12.25 · 헤럴드경제 12.25 · 서울신문 12.25 · 한국경제 12.25\n📷 사진: kbc광주방송, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 국민의힘TV, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / U.S. Department of Justice - Internation, Public domain · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-26T10:29:57",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "한국경제TV",
+    "url": "https://n.news.naver.com/mnews/article/215/0001277533",
+    "time": "2026-12-25 22:08:57"
+   },
+   {
+    "press": "헤럴드경제",
+    "url": "https://n.news.naver.com/mnews/article/016/0002741713",
+    "time": "2026-12-25 18:30:11"
+   },
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003712338",
+    "time": "2026-12-25 10:44:17"
+   },
+   {
+    "press": "한국경제",
+    "url": "https://n.news.naver.com/mnews/article/015/0005369728",
+    "time": "2026-12-25 12:24:17"
+   }
+  ]
+ },
+ {
+  "id": "20261226-04",
+  "title": "귀 기울인다는 성탄 메시지",
+  "caption": "<귀 기울인다는 성탄 메시지>\n\n국민 목소리를 듣는 게\n정치의 책임이라는 말…\n\n그런데 대학가 시국선언엔\n직접적인 답이 없었습니다\n\n듣고 있다면\n이제는 답할 차례 아닐까요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 시국선언에 답해야\n2 국정에 집중해야\n\n📌 출처: 연합뉴스TV 12.25 · 매일경제 12.25 · 한경비즈니스 12.25 · 연합뉴스 12.25\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-26T10:30:34",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "연합뉴스TV",
+    "url": "https://n.news.naver.com/mnews/article/422/0000939747",
+    "time": "2026-12-25 13:54:29"
+   },
+   {
+    "press": "매일경제",
+    "url": "https://n.news.naver.com/mnews/article/009/0005782840",
+    "time": "2026-12-25 18:31:06"
+   },
+   {
+    "press": "한경비즈니스",
+    "url": "https://n.news.naver.com/mnews/article/050/0000114932",
+    "time": "2026-12-25 10:32:15"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016520160",
+    "time": "2026-12-25 10:26:42"
+   }
+  ]
  }
 ]
