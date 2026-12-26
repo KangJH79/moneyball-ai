@@ -8673,5 +8673,141 @@
     "time": "2026-12-25 10:26:42"
    }
   ]
+ },
+ {
+  "id": "20261227-01",
+  "title": "결정해 놓고 야당 탓?",
+  "caption": "<결정해 놓고 야당 탓?>\n\n한은 지방 이전 공방…\n대통령은 야당에 물었고\n장동혁 대표는\n\"변명\"이라 받아쳤습니다\n\n설명할 사람은\n과연 누구일까요?\n\n여러분 생각은? 댓글로 1 또는 2\n1 야당 탓은 무리\n2 국힘도 답해야\n\n📌 출처: 연합뉴스TV 12.26 · 뉴스1 12.26 · 뉴시스 12.26 · 경기일보 12.26\n📷 사진: 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-27T00:05:36",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "연합뉴스TV",
+    "url": "https://n.news.naver.com/mnews/article/422/0000939999",
+    "time": "2026-12-26 18:30:18"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009365782",
+    "time": "2026-12-26 21:34:18"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014407490",
+    "time": "2026-12-26 18:07:30"
+   },
+   {
+    "press": "경기일보",
+    "url": "https://n.news.naver.com/mnews/article/666/0000138273",
+    "time": "2026-12-26 20:49:08"
+   }
+  ]
+ },
+ {
+  "id": "20261227-02",
+  "title": "필버 멈추라기 전에, 탄핵은?",
+  "caption": "<필버 멈추라기 전에, 탄핵은?>\n\n이 대통령, 필버 철회 요청\n국민의힘 \"탄핵 입장부터\"\n\n대학생 행진엔 직접 언급 없더니\n야당 필버엔 공개 요청…\n\n여러분은 어떻게 보십니까\n출처: 뉴시스·매일신문 등\n\n여러분 생각은? 댓글로 1 또는 2\n1 탄핵 추진한 여당\n2 필버 나선 야당\n\n📌 출처: 경향신문 12.26 · 매일신문 12.26 · 뉴스1 12.26 · 뉴시스 12.26\n📷 사진: 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-27T00:06:03",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "경향신문",
+    "url": "https://n.news.naver.com/mnews/article/032/0003491361",
+    "time": "2026-12-26 14:09:00"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001047912",
+    "time": "2026-12-26 13:19:09"
+   },
+   {
+    "press": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009365602",
+    "time": "2026-12-26 14:48:21"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014407681",
+    "time": "2026-12-26 22:08:46"
+   }
+  ]
+ },
+ {
+  "id": "20261227-03",
+  "title": "대학가로 간다는 탄핵소추단",
+  "caption": "<대학가로 간다는 탄핵소추단>\n\n대학가 반발이 번지자\n소추단이 꺼낸 시국대화\n\n23일 국회 앞엔\n주최 측 추산 8500명…\n\n설명하러 가는 건가\n들으러 가는 건가\n\n여러분 생각은? 댓글로 1 또는 2\n1 설명 들어보자\n2 탄핵부터 재고해야\n\n📌 출처: 매일경제 12.26 · 세계일보 12.26 · 더팩트 12.26 · 뉴시스 12.26\n📷 사진: 델리민주 Daily Minjoo, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 서울의소리 Voice of Seoul News, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-27T00:06:27",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "매일경제",
+    "url": "https://n.news.naver.com/mnews/article/009/0005782962",
+    "time": "2026-12-26 17:02:15"
+   },
+   {
+    "press": "세계일보",
+    "url": "https://n.news.naver.com/mnews/article/022/0004186037",
+    "time": "2026-12-26 21:34:07"
+   },
+   {
+    "press": "더팩트",
+    "url": "https://n.news.naver.com/mnews/article/629/0000565430",
+    "time": "2026-12-26 18:35:11"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014407465",
+    "time": "2026-12-26 16:51:30"
+   }
+  ]
+ },
+ {
+  "id": "20261227-04",
+  "title": "주진우, 자유법률연대 창설",
+  "caption": "<주진우, 자유법률연대 창설>\n\n성탄절에 전해진 소식\n학생·시민 법률지원\n변호사도 연결하겠다고\n\n목소리 냈다는 이유로\n홀로 떨지 않기를…\n그 방패, 끝까지 가길\n\n여러분 생각은? 댓글로 1 또는 2\n1 든든하다, 응원\n2 더 지켜보겠다\n\n📌 출처: 머니투데이 12.26 · 노컷뉴스 12.25 · 데일리안 12.25 · 헤럴드경제 12.25\n📷 사진: Solomon203, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-27T00:06:56",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "머니투데이",
+    "url": "https://n.news.naver.com/mnews/article/008/0005460372",
+    "time": "2026-12-26 15:02:12"
+   },
+   {
+    "press": "노컷뉴스",
+    "url": "https://n.news.naver.com/mnews/article/079/0004224006",
+    "time": "2026-12-25 17:19:08"
+   },
+   {
+    "press": "데일리안",
+    "url": "https://n.news.naver.com/mnews/article/119/0003170699",
+    "time": "2026-12-25 15:54:07"
+   },
+   {
+    "press": "헤럴드경제",
+    "url": "https://n.news.naver.com/mnews/article/016/0002741693",
+    "time": "2026-12-25 16:03:07"
+   }
+  ]
  }
 ]
