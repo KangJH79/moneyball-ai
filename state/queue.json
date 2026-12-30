@@ -8884,7 +8884,7 @@
   "caption": "<파병안·민생 3법은 통과>\n\n그래도 할 일은 했다.\n파병 연장안 4건,\n일몰 앞둔 법안 3건 처리.\n\n남은 건 5건…\n탄핵이 부른 대치,\n이제 여당이 답할까?\n\n여러분 생각은? 댓글로 1 또는 2\n1 취소 결의안 상정\n2 필리버스터 중단\n\n📌 출처: JTBC 12.29 · 프레시안 12.29 · 연합뉴스 12.29 · 데일리안 12.29\n📷 사진: Thomas1313, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · 잘라서 글자 얹음",
   "cards": 5,
   "made": "2026-12-30T07:14:57",
-  "status": "ready",
+  "status": "failed",
   "template": "react",
   "deliverable": null,
   "guide_url": null,
@@ -8910,7 +8910,9 @@
     "url": "https://n.news.naver.com/mnews/article/119/0003171474",
     "time": "2026-12-29 06:10:10"
    }
-  ]
+  ],
+  "error": "HTTP 400 code=9007 sub=2207027 Media ID is not available",
+  "failed_at": "2026-12-30T15:31:16+09:00"
  },
  {
   "id": "20261230-04",
