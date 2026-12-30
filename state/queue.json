@@ -8957,5 +8957,141 @@
     "time": "2026-12-29 09:19:25"
    }
   ]
+ },
+ {
+  "id": "20261231-01",
+  "title": "소추위원도 '자신 없다'",
+  "caption": "<소추위원도 '자신 없다'>\n\n대법원장 탄핵인데\n소추위원의 말이\n\"자신 없다\"…\n\n당 주의 뒤\n사과하고 소추단 사임\n\n말만 거두면 끝일까?\n\n여러분 생각은? 댓글로 1 또는 2\n1 무리한 탄핵이다\n2 끝까지 따져야 한다\n\n📌 출처: 매일경제 12.30 · 노컷뉴스 12.30 · 프레시안 12.31 · 주간경향 12.30\n📷 사진: Constitutional Court of Korea, Attribution · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-31T06:27:55",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "매일경제",
+    "url": "https://n.news.naver.com/mnews/article/009/0005784616",
+    "time": "2026-12-30 11:18:10"
+   },
+   {
+    "press": "노컷뉴스",
+    "url": "https://n.news.naver.com/mnews/article/079/0004225202",
+    "time": "2026-12-30 11:23:08"
+   },
+   {
+    "press": "프레시안",
+    "url": "https://n.news.naver.com/mnews/article/002/0002472762",
+    "time": "2026-12-31 05:01:45"
+   },
+   {
+    "press": "주간경향",
+    "url": "https://n.news.naver.com/mnews/article/033/0000054463",
+    "time": "2026-12-30 16:52:25"
+   }
+  ]
+ },
+ {
+  "id": "20261231-02",
+  "title": "비상벨과 초인종, 청년의 일침",
+  "caption": "<비상벨과 초인종, 청년의 일침>\n\n청년들이 입을 열었다\n\"탄핵은 초인종이 아니다\"\n한 대학생의 말이다\n\n낙인보다 근거를…\n이 당연한 요구, 반갑다\n국민의힘도 쓴소리\n새겨들어야 하지 않을까\n\n여러분 생각은? 댓글로 1 또는 2\n1 힘껏 응원한다\n2 더 지켜보겠다\n\n📌 출처: 시사저널 12.30 · 연합뉴스 12.30 · 뉴시스 12.30 · 프레시안 12.30\n📷 사진: 국민의힘TV, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-31T06:28:20",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "시사저널",
+    "url": "https://n.news.naver.com/mnews/article/586/0000145359",
+    "time": "2026-12-30 14:14:12"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016528907",
+    "time": "2026-12-30 20:07:07"
+   },
+   {
+    "press": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014414909",
+    "time": "2026-12-30 13:21:00"
+   },
+   {
+    "press": "프레시안",
+    "url": "https://n.news.naver.com/mnews/article/002/0002472752",
+    "time": "2026-12-30 19:48:59"
+   }
+  ]
+ },
+ {
+  "id": "20261231-03",
+  "title": "2조6000억이 내 지갑에선?",
+  "caption": "<2조6000억이 내 지갑에선?>\n\n\"찔끔이라구요?\"\n이 대통령의 직접 반박\n\n그런데 연봉 5천 직장인\n과표 감세는 월 8250원 추산…\n\n물가만큼은 올렸나요?\n체감이 답 아닐까요\n\n여러분 생각은? 댓글로 1 또는 2\n1 도움은 된다\n2 여전히 찔끔이다\n\n📌 출처: 매일경제 12.30 · JIBS 12.30 · 머니투데이 12.31 · 매일신문 12.30\n📷 사진: Republic of Korea, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-31T06:28:44",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "매일경제",
+    "url": "https://n.news.naver.com/mnews/article/009/0005784672",
+    "time": "2026-12-30 13:51:08"
+   },
+   {
+    "press": "JIBS",
+    "url": "https://n.news.naver.com/mnews/article/661/0000088873",
+    "time": "2026-12-30 15:06:12"
+   },
+   {
+    "press": "머니투데이",
+    "url": "https://n.news.naver.com/mnews/article/008/0005462214",
+    "time": "2026-12-31 03:31:00"
+   },
+   {
+    "press": "매일신문",
+    "url": "https://n.news.naver.com/mnews/article/088/0001048606",
+    "time": "2026-12-30 13:14:13"
+   }
+  ]
+ },
+ {
+  "id": "20261231-04",
+  "title": "웃고 넘기는 건 연말까지",
+  "caption": "<웃고 넘기는 건 연말까지>\n\n김민석 대표의 경고장.\n윤리심판원 반발에는\n\"선을 넘는 발언\"이라고.\n\n자신에 대한 청원은 기각,\n친청계는 공정을 묻는데\n돌아온 건 조치 예고…\n이게 답이 됩니까?\n\n여러분 생각은? 댓글로 1 또는 2\n1 당연한 기강 잡기\n2 이견 입막음\n\n📌 출처: 아시아경제 12.30 · 강원일보 12.30 · 연합뉴스 12.30 · 시사저널 12.30\n📷 사진: 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2026-12-31T06:29:09",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "아시아경제",
+    "url": "https://n.news.naver.com/mnews/article/277/0005862701",
+    "time": "2026-12-30 15:51:18"
+   },
+   {
+    "press": "강원일보",
+    "url": "https://n.news.naver.com/mnews/article/087/0001241692",
+    "time": "2026-12-30 17:07:10"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016528645",
+    "time": "2026-12-30 16:42:53"
+   },
+   {
+    "press": "시사저널",
+    "url": "https://n.news.naver.com/mnews/article/586/0000145390",
+    "time": "2026-12-30 18:24:07"
+   }
+  ]
  }
 ]
