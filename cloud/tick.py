@@ -1,4 +1,4 @@
-"""클라우드 회차(GitHub Actions, PC 없이) — ① 정해진 시각이면 캐러셀 1편 발행 ② 최근 글 댓글에 자료 DM(비공개 답장)
+"""클라우드 회차(GitHub Actions, PC 없이) — ① 정해진 시각이면 1편 발행(item format = reel → 릴스 · 아니면 캐러셀) ② 최근 글 댓글에 자료 DM(비공개 답장)
 ③ 다음에 깰 대기 시간을 GITHUB_OUTPUT 'next' 로.
 
 발행 규칙(config): 하루 posts_per_day 편 · slots(예 10:00·15:00·21:00) 이후 · 직전 글과 min_gap_minutes 이상 · end 넘으면 그날 끝.
@@ -110,7 +110,42 @@ def head_ok(u):
         return False
 
 
+def head_size(u):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=30) as r:
+            return int(r.headers.get("Content-Length") or 0) if r.status == 200 else 0
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def publish_reel(item):
+    """★12-31 릴스(챌린지클래스 4강: 하루 릴스 2 + 사진 1) — video_url = media 브랜치 raw 주소(인스타카드뉴스 tick 과 같은 방식)."""
+    url = f"https://raw.githubusercontent.com/{REPO}/media/{item['id']}/reel.mp4"
+    size = head_size(url)
+    if size < 100_000:
+        raise IGErr(f"릴스 파일 주소 안 열림·너무 작음({size}B)", "media")
+    cid = api("POST", f"{UID}/media", media_type="REELS", video_url=url, caption=item["caption"],
+              share_to_feed="true", thumb_offset=str(item.get("thumb_offset_ms") or 1000))["id"]
+    wait_ready(cid, tries=100)              # 영상 처리 최대 5분
+    if DRY:
+        print(f"DRY: 릴스 컨테이너 FINISHED({size // 1024}KB) — 발행 안 함")
+        return None
+    mid = api("POST", f"{UID}/media_publish", creation_id=cid)["id"]
+    info = api("GET", mid, fields="permalink,timestamp,caption,media_product_type")
+    return {"id": item["id"], "media_id": mid, "permalink": info.get("permalink"), "format": "reel",
+            "published_at": dt.datetime.now(KST).isoformat(timespec="seconds"), "cards": item["cards"],
+            "caption_ok": (info.get("caption") or "").strip() == item["caption"].strip(),
+            "deliverable": item.get("deliverable"), "guide_url": item.get("guide_url"), "dm_text": item.get("dm_text")}
+
+
 def publish(item):
+    if item.get("format") == "reel":
+        try:
+            return publish_reel(item)
+        except IGErr as e:
+            if e.code in BLOCK_CODES or "limit" in str(e).lower():
+                raise
+            print(f"릴스 실패 → 같은 글을 캐러셀로: {e}")
     urls = [f"https://raw.githubusercontent.com/{REPO}/media/{item['id']}/{i:02d}.jpg" for i in range(1, item["cards"] + 1)]
     bad = [u for u in urls if not head_ok(u)]
     if bad:
@@ -286,7 +321,7 @@ def main():
                         if blk:
                             js("blocked.json", {})
                         commit(f"published {item['id']}")
-                        msg = f"발행 {item['id']} {rec['permalink']} ({rec['cards']}장, 본문 일치 {rec['caption_ok']})"
+                        msg = f"발행 {item['id']} {rec.get('format')} {rec['permalink']} ({rec['cards']}장, 본문 일치 {rec['caption_ok']})"
                         k2 = min(len(pub_today) + 1, len(slots) - 1)
                         due = max(slots[k2], dt.datetime.now(KST) + GAP)
                     else:
