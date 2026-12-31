@@ -9066,7 +9066,7 @@
   "caption": "<웃고 넘기는 건 연말까지>\n\n김민석 대표의 경고장.\n윤리심판원 반발에는\n\"선을 넘는 발언\"이라고.\n\n자신에 대한 청원은 기각,\n친청계는 공정을 묻는데\n돌아온 건 조치 예고…\n이게 답이 됩니까?\n\n여러분 생각은? 댓글로 1 또는 2\n1 당연한 기강 잡기\n2 이견 입막음\n\n📌 출처: 아시아경제 12.30 · 강원일보 12.30 · 연합뉴스 12.30 · 시사저널 12.30\n📷 사진: 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
   "cards": 5,
   "made": "2026-12-31T06:29:09",
-  "status": "ready",
+  "status": "retired",
   "template": "react",
   "deliverable": null,
   "guide_url": null,
@@ -9094,5 +9094,113 @@
    }
   ],
   "format": "reel"
+ },
+ {
+  "id": "20270101-01",
+  "title": "총력전 중에 터진 5·18 회견",
+  "caption": "<총력전 중에 터진 5·18 회견>\n\n당은 탄핵소추 비판 총력전\n그런데 시선은 또 다른 곳…\n\n이 의원 \"성역이 됐다\"\n당내에선 쓴소리\n\n힘은 모을 때 힘이 됩니다\n\n여러분 생각은? 댓글로 1 또는 2\n1 설명이 필요하다\n2 지금은 부적절\n\n📌 출처: JTBC 12.31 · 경향신문 12.31 · MBC 12.31 · 프레시안 12.31\n📷 사진: Simon Villeneuve, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2027-01-01T01:23:09",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "JTBC",
+    "url": "https://n.news.naver.com/mnews/article/437/0000528265",
+    "time": "2026-12-31 15:48:23"
+   },
+   {
+    "press": "경향신문",
+    "url": "https://n.news.naver.com/mnews/article/032/0003492469",
+    "time": "2026-12-31 15:07:00"
+   },
+   {
+    "press": "MBC",
+    "url": "https://n.news.naver.com/mnews/article/214/0001545662",
+    "time": "2026-12-31 20:19:44"
+   },
+   {
+    "press": "프레시안",
+    "url": "https://n.news.naver.com/mnews/article/002/0002472921",
+    "time": "2026-12-31 16:56:19"
+   }
+  ],
+  "format": "carousel",
+  "thumb_offset_ms": 1000
+ },
+ {
+  "id": "20270101-02",
+  "title": "성찰하겠다, 그런데 직진?",
+  "caption": "<성찰하겠다, 그런데 직진?>\n\n당 안에서도 우려…\n대학가에서도 반대…\n\n그래도 김민석 대표는\n\"모든 걸 다 걸고\"\n\n성찰은 대체 어디에…?\n\n여러분 생각은? 댓글로 1 또는 2\n1 멈추고 들어야\n2 끝까지 가야\n\n📌 출처: 문화일보 12.31 · 중앙일보 12.31 · 연합뉴스 12.31 · 주간조선 12.31\n📷 사진: 서울의소리 Voice of Seoul News, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · 잘라서 글자 얹음 / 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2027-01-01T01:23:35",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "문화일보",
+    "url": "https://n.news.naver.com/mnews/article/021/0002843873",
+    "time": "2026-12-31 17:59:12"
+   },
+   {
+    "press": "중앙일보",
+    "url": "https://n.news.naver.com/mnews/article/025/0003576599",
+    "time": "2026-12-31 18:21:14"
+   },
+   {
+    "press": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016530508",
+    "time": "2026-12-31 19:15:21"
+   },
+   {
+    "press": "주간조선",
+    "url": "https://n.news.naver.com/mnews/article/053/0000064297",
+    "time": "2026-12-31 23:08:06"
+   }
+  ],
+  "format": "reel",
+  "thumb_offset_ms": 1000
+ },
+ {
+  "id": "20270101-03",
+  "title": "돌멩이 자처한 여당 대표",
+  "caption": "<돌멩이 자처한 여당 대표>\n\n대통령이 부른 '돌멩이'\n여당 대표가 손들었습니다\n\n지지율은 동반 추락인데…\n당내서도 나오는 우려\n\n지금 필요한 건 결집일까요\n민심을 듣는 귀일까요\n\n여러분 생각은? 댓글로 1 또는 2\n1 결집이 필요하다\n2 민심이 먼저다\n\n📌 출처: 서울신문 12.31 · 조선일보 01.01 · 시사저널 12.31 · 경향신문 12.31\n📷 사진: 경기도청 언론협력담당관, KOGL Type 1 (http://www.kogl.or.kr/info/licenseType1.do) · 잘라서 글자 얹음",
+  "cards": 5,
+  "made": "2027-01-01T01:24:02",
+  "status": "ready",
+  "template": "react",
+  "deliverable": null,
+  "guide_url": null,
+  "dm_text": null,
+  "articles": [
+   {
+    "press": "서울신문",
+    "url": "https://n.news.naver.com/mnews/article/081/0003713801",
+    "time": "2026-12-31 11:22:14"
+   },
+   {
+    "press": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004018698",
+    "time": "2027-01-01 00:50:08"
+   },
+   {
+    "press": "시사저널",
+    "url": "https://n.news.naver.com/mnews/article/586/0000145465",
+    "time": "2026-12-31 18:00:12"
+   },
+   {
+    "press": "경향신문",
+    "url": "https://n.news.naver.com/mnews/article/032/0003492490",
+    "time": "2026-12-31 16:27:00"
+   }
+  ],
+  "format": "reel",
+  "thumb_offset_ms": 1000
  }
 ]
