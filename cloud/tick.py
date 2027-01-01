@@ -138,6 +138,24 @@ def publish_reel(item):
             "deliverable": item.get("deliverable"), "guide_url": item.get("guide_url"), "dm_text": item.get("dm_text")}
 
 
+def publish_image(item):
+    """★1-01 강의판(챌린지클래스 4강: 사진 한 장 카드뉴스) — 사진 게시물 1장(캐러셀은 2장부터라 따로)."""
+    url = f"https://raw.githubusercontent.com/{REPO}/media/{item['id']}/01.jpg"
+    if not head_ok(url):
+        raise IGErr("카드 그림 주소 안 열림", "media")
+    cid = api("POST", f"{UID}/media", image_url=url, caption=item["caption"])["id"]
+    wait_ready(cid)
+    if DRY:
+        print("DRY: 사진 컨테이너까지 OK — 발행 안 함")
+        return None
+    mid = api("POST", f"{UID}/media_publish", creation_id=cid)["id"]
+    info = api("GET", mid, fields="permalink,timestamp,caption")
+    return {"id": item["id"], "media_id": mid, "permalink": info.get("permalink"), "format": "image",
+            "published_at": dt.datetime.now(KST).isoformat(timespec="seconds"), "cards": 1,
+            "caption_ok": (info.get("caption") or "").strip() == item["caption"].strip(),
+            "deliverable": item.get("deliverable"), "guide_url": item.get("guide_url"), "dm_text": item.get("dm_text")}
+
+
 def publish(item):
     if item.get("format") == "reel":
         try:
@@ -145,7 +163,9 @@ def publish(item):
         except IGErr as e:
             if e.code in BLOCK_CODES or "limit" in str(e).lower():
                 raise
-            print(f"릴스 실패 → 같은 글을 캐러셀로: {e}")
+            print(f"릴스 실패 → 같은 글을 사진/캐러셀로: {e}")
+    if item.get("format") == "image" or int(item.get("cards") or 0) == 1:
+        return publish_image(item)
     urls = [f"https://raw.githubusercontent.com/{REPO}/media/{item['id']}/{i:02d}.jpg" for i in range(1, item["cards"] + 1)]
     bad = [u for u in urls if not head_ok(u)]
     if bad:
